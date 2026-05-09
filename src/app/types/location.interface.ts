@@ -1,5 +1,5 @@
 export interface Location{
-    id: number,
+      id: number,
       title: string,
       content: string,
       opened: boolean,
